@@ -70,6 +70,9 @@ My research focuses on **sustainability-oriented life-cycle management of transp
 
 {% assign pub_year = 2027 %}
 {% capture pub_content %}
+- *Transportation Research Part D: Transport and Environment*: &nbsp;[Quantifying greenhouse gas emissions from long-life pavements considering temporal dynamics and carbonation](https://www.sciencedirect.com/science/article/pii/S1361920926005572).  
+  Xinyi Liu, Zizhuang Yang, **Jin Li**\*, Feipeng Xiao\*.
+
 - *China Journal of Highway and Transport*: &nbsp;[A Lightweight Bayesian Uncertainty Quantification Method for Long-Term Pavement Performance Prediction](https://link.cnki.net/urlid/61.1313.u.20261102.1338.002).  
   **Jin Li**, Huailei Cheng\*, Wentao He, Xiaoqing Yu, Lijun Sun, Xudong Wang, Xingye Zhou.
 {% endcapture %}
