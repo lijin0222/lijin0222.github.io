@@ -41,7 +41,7 @@ My research focuses on **sustainability-oriented life-cycle management of transp
 - *2026.11*: &nbsp; New paper accepted by [Transportation Research Part D: Transport and Environment](https://www.sciencedirect.com/science/article/pii/S1361920926005572).
 - *2026.09*: &nbsp; New paper accepted by [China Journal of Highway and Transport](https://zgglxb.chd.edu.cn/EN/home).
 - *2026.09*: &nbsp; New paper accepted by [Transportation Research Part D: Transport and Environment](https://www.sciencedirect.com/science/article/pii/S1361920926003998).
-- *2026.08*: &nbsp; New paper accepted by [Nature Communications](https://www.nature.com/ncomms/).
+- *2026.08*: &nbsp; New paper accepted by [Nature Communications](https://www.nature.com/articles/s41467-026-79087-3).
 - *2026.03*: &nbsp; Selected as a Handling Editor for [Transportation Research Record](https://journals.sagepub.com/home/trr).
 - *2026.01*: &nbsp; New paper accepted by [Transportation Research Part D: Transport and Environment](https://www.sciencedirect.com/science/article/abs/pii/S1361920926000015).
 
