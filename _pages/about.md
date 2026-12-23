@@ -89,6 +89,9 @@ My research focuses on **sustainability-oriented life-cycle management of transp
 
 {% assign pub_year = 2026 %}
 {% capture pub_content %}
+- *Nature Communications*: &nbsp;[Electric vehicles accelerate pavement damage but deliver net climate and cost benefits](https://www.nature.com/articles/s41467-026-79087-3).  
+  **Jin Li**, Wentao He, João Santos\*, Qian Xiang, Xiaowei Chen, Huailei Cheng, Lijun Sun, Hessam AzariJafari, Zhi Cao\*, Feipeng Xiao\*.
+
 - *Transportation Research Part D: Transport and Environment*: &nbsp;[Unraveling divergence in pavement LCA tools through attribution analysis](https://www.sciencedirect.com/science/article/pii/S1361920926003998).  
   **Jin Li**, Wei Sheng, Yuhong Wang\*.
 
@@ -304,5 +307,5 @@ My research focuses on **sustainability-oriented life-cycle management of transp
 
 
 <p style="font-size: 0.85em; color: #888; margin-top: 30px;">
-  Last updated: Nov 2026
+  Last updated: Dec 2026
 </p>
